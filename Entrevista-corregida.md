@@ -1,0 +1,2 @@
+https://www.dropbox.com/s/5dsodou8799qwld/Entrevista%20N1.doc?dl=0.
+Corregi solo sintaxis.. lo demás está ok para mi... si estás de acuerdo, mandáselo a Lisandro cuanto antes, a ver si tenemos respuesta antes del finde. Saludos!
