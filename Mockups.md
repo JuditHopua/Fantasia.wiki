@@ -1,0 +1,4 @@
+[Pantallas Presupuestos](https://www.dropbox.com/s/lhtx9r2c375yqrf/Outlook.com.zip?dl=0)
+
+Te dejo los scan de lo que hicimos hoy. Todavía no tuve respuesta de Fede Crespi y le dejé a Nelson, y justo se desconectó.
+Seguimos en contacto. Saludos!
