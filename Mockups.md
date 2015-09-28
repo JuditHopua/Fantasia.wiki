@@ -2,3 +2,6 @@
 
 Te dejo los scan de lo que hicimos hoy. Todavía no tuve respuesta de Fede Crespi y le dejé a Nelson, y justo se desconectó.
 Seguimos en contacto. Saludos!
+
+A la noche sigo... es muy facil con este programita.
+[Mockup Filtrar Presupuesto V1.0](https://www.dropbox.com/s/b1820806ede5avh/FiltrarPresupuesto.bmpr?dl=0)
