@@ -14,3 +14,5 @@ Judit acá dejo el Mockup de CrearPresupuesto con sus derivaciones
 [Crear Presupuesto Project](https://www.dropbox.com/s/iu58dzfoevj7m0h/CrearPresupuesto.bmpr?dl=0)
 
 Mañana sigo... https://www.dropbox.com/s/b1820806ede5avh/FiltrarPresupuesto.bmpr?dl=0
+
+Subo mi mockup final en los dos formatos... https://www.dropbox.com/s/b1820806ede5avh/FiltrarPresupuesto.bmpr?dl=0 / https://www.dropbox.com/s/291n5y3n3jt00fs/FiltrarPresupuesto.pdf?dl=0
