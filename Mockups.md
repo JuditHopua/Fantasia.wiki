@@ -20,3 +20,9 @@ Subo mi mockup final en los dos formatos... https://www.dropbox.com/s/b1820806ed
 Acá van mis Mocukups con las correcciones
 [CrearPresupusto.bmpr](https://www.dropbox.com/s/w5w55b8k36oc3v9/CrearPresupuesto.bmpr?dl=0)  /
 [CrearPresupuesto.pdf](https://www.dropbox.com/s/9guyjutwmfz8e51/CrearPresupuesto.pdf?dl=0)
+
+Mockups corregidos:
+https://www.dropbox.com/s/g5zzghi8ca01wp4/CrearPresupuesto.bmpr?dl=0
+https://www.dropbox.com/s/96nxee0e06goem3/CrearPresupuesto.pdf?dl=0
+https://www.dropbox.com/s/b1820806ede5avh/FiltrarPresupuesto.bmpr?dl=0
+https://www.dropbox.com/s/291n5y3n3jt00fs/FiltrarPresupuesto.pdf?dl=0
