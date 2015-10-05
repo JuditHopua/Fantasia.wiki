@@ -22,3 +22,8 @@ Lleva tiempo el analizar los pasos por más que clones.
 Estaría bueno que el flaco ya pudiera estar viendo los CU el miércoles, cosa que nos de tiempo para corregir antes del próximo skype.
 Nos mantenemos en contacto por Face... saludos!! y suerte!!
 https://www.dropbox.com/s/t2ki32vavjarhxj/Carpinterias%20de%20alumunioV5.rem?dl=0
+-------------------------------------------------------------------------------------------------------------
+
+Judit te dejo lo que hice
+
+[Carpinterías de aluminioV6](https://www.dropbox.com/s/ymi2ulge44ux0e5/Carpinterias%20de%20alumunioV6.rem?dl=0)
