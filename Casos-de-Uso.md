@@ -25,6 +25,6 @@ https://www.dropbox.com/s/t2ki32vavjarhxj/Carpinterias%20de%20alumunioV5.rem?dl=
 
 -------------------------------------------------------------------------------------------------------------
 
-Judit te dejo lo que hice
+Judit te dejo e link actualizado (con los catálogos y backup)
 
-[Carpinterías de aluminioV6](https://www.dropbox.com/s/ymi2ulge44ux0e5/Carpinterias%20de%20alumunioV6.rem?dl=0)
+[Carpinterías de aluminioV6](https://www.dropbox.com/s/6ufq2vcf7184sv0/Carpinterias%20de%20alumunioV6.rem?dl=0)
